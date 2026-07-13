@@ -1,16 +1,16 @@
-## Hi there 👋
+# Rakheeb Shaik
 
-<!--
-**RakheebShaik-web/RakheebShaik-web** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Equity trader building algorithmic trading systems for U.S. equities.
 
-Here are some ideas to get you started:
+Currently building:
+- **Equity Bot Platform** — multi-tenant, institutional-grade trading bot management & analytics system (FastAPI, PostgreSQL, React)
+- **Requitybot** — ALMA 2H crossover algo trading bot for U.S. stocks, live on Alpaca, with Discord alerts & EOD performance dashboard
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Background:** Equity trader at Shah Equity, focused on U.S. equities/ETFs across intraday and swing strategies. BTech CS (AI & ML) — NRI University, 2025.
+
+## Stack
+`Python` `FastAPI` `PostgreSQL` `React` `Alpaca API`
+
+## Find me
+📍 Hyderabad, India
+📧 shaikrakheeb280@gmail.com
