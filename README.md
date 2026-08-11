@@ -1,10 +1,14 @@
-# Hi, I'm Rakheeb Shaik 
+# Hi, I'm Rakheeb Shaikh
 
 ### Equity Trader · Algorithmic Trading Systems Builder
 
 I'm an equity trader and software developer based in Hyderabad, India, focused on building reliable algorithmic trading systems for U.S. equities and ETFs.
 
 My work sits at the intersection of **market strategy, execution, risk management, and trading infrastructure**. I build tools that turn systematic trading ideas into observable, maintainable, production-ready systems.
+
+### [View my portfolio →](https://rakheeb.vercel.app/)
+
+Explore my selected trading systems, technical stack, research process, and approach to risk and execution.
 
 ## What I'm Building
 
