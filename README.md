@@ -1,109 +1,63 @@
 <div align="center">
 
-# RAKHEEB SHAIK
+# Rakheeb Shaikh
 
-**Algorithmic Trading Systems Engineer** · Hyderabad, India
+### Algorithmic Trader · Quant Developer
 
-Building production-grade infrastructure for systematic U.S. equity trading.
+I turn trading ideas into tested, risk-aware, automated systems.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ion-global-analytcs-a2598642b)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:shaikrakheeb280@gmail.com)
+[Portfolio](https://www.rakheebshaik.com) · [LinkedIn](https://www.linkedin.com/in/rakheeb-shaik-aba0762b5/) · [Email](mailto:shaikrakheeb280@gmail.com)
 
 </div>
 
----
+## About
 
-## What I Do
+I'm based in Hyderabad, India, with a background in Computer Science and AI. My work sits at the intersection of quantitative research, risk engineering, execution, and system monitoring.
 
-I design, build, and operate algorithmic trading systems for U.S. equities and ETFs. My work spans signal research, execution infrastructure, risk controls, and live system monitoring — from backtesting to production deployment.
+I build for two different market structures: U.S. equities and Indian options. The goal is not unnecessary complexity—it is a process that can be tested, inspected, and improved.
 
-I focus on **reliability over complexity**: systems that run consistently, fail safely, and produce observable, auditable results.
-
----
-
-## Selected Projects
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### Equity Bot Platform
-Multi-tenant platform for managing algorithmic trading bots, accounts, strategies, and performance analytics.
-
-- FastAPI backend with PostgreSQL persistence
-- React-based management and analytics interface
-- Multi-tenant architecture for isolated users and accounts
-- Bot lifecycle, configuration, and operational monitoring
-- Portfolio and strategy performance analytics
-
-`Python` `FastAPI` `PostgreSQL` `React`
-
-</td>
-<td width="50%" valign="top">
-
-### Requitybot
-Live algorithmic trading bot for U.S. stocks built around an ALMA 2-hour crossover strategy, connected to Alpaca.
-
-- Automated signal generation and trade execution
-- Alpaca brokerage and market-data integration
-- Discord alerts for trading and operational events
-- Position, order, and bot-state tracking
-- Operational safeguards for live trading
-
-`Python` `Alpaca API` `Discord` `PostgreSQL`
-
-</td>
-</tr>
-</table>
-
----
-
-## Technical Focus
-
-| Domain | Capabilities |
-|--------|-------------|
-| **Strategy Research** | Signal development, backtesting, walk-forward validation, parameter sensitivity analysis |
-| **Execution Infrastructure** | Broker API integration, order management, fill monitoring, slippage tracking |
-| **Risk Management** | Position sizing, drawdown controls, portfolio-level exposure limits, kill switches |
-| **System Operations** | Process monitoring, error handling, state persistence, reconciliation, alerting |
-| **Data Infrastructure** | Market data pipelines, historical data management, tick-level processing |
-
----
-
-## Tech Stack
-
-```
-Languages:    Python, SQL, JavaScript, HTML/CSS
-Backend:      FastAPI, PostgreSQL, Supabase
-Frontend:     React, Tailwind CSS
-Infrastructure: Vercel, Docker, Linux
-Broker APIs:  Alpaca Markets
-Monitoring:   Discord Webhooks, Custom Dashboards
-Tools:        Git, REST APIs, WebSocket
+```text
+Research  →  Validate  →  Automate  →  Monitor
 ```
 
----
+## Selected work
 
-## Background
+| Project | What it does | Core tools |
+| --- | --- | --- |
+| [Automated U.S. Stock Trading Bot](https://github.com/RakheebShaik-web/alpaca.bot-eod-dashboard) | Automates screening, risk controls, order handling, and operational monitoring for U.S. equities. | Python · Alpaca API · HTML |
+| [Quant Screener](https://github.com/RakheebShaik-web/quant-screener) | Screens liquid stocks and applies trend, momentum, and risk-aware position-sizing rules. | Quant research · Market data |
+| [NSE Options Strategy](https://github.com/RakheebShaik-web/stocks-options-strategy) | Research system for Indian options using explicit volatility, trend, liquidity, and event-risk conditions. | Python · Options research |
+| [Portfolio](https://github.com/RakheebShaik-web/rakheebshaik.com) | A command-driven Windows 95-inspired personal portfolio with live GitHub activity. | JavaScript · HTML · CSS |
 
-**Equity Trader** · Shah Equity
-U.S. equities and ETFs across intraday and swing strategies
+## Engineering focus
 
-**B.Tech Computer Science (AI & ML)** · NRI University · 2025
+- Systematic strategy research and validation
+- Risk-based position sizing and exposure controls
+- Broker API integration and automated order lifecycles
+- Duplicate-order protection and auditable decisions
+- Monitoring, alerts, reconciliation, and failure recovery
+- Clear dashboards for live and research systems
 
----
+## Tools I work with
 
-## Current Focus
+```text
+Languages       Python · JavaScript · TypeScript · SQL
+Backend         FastAPI · PostgreSQL · REST APIs · WebSockets
+Frontend        React · HTML · CSS
+Infrastructure  Docker · Linux · Git · Vercel
+Markets         U.S. equities · NSE options
+```
 
-- Building robust infrastructure for deploying and managing multiple concurrent trading strategies
-- Improving execution quality, risk controls, and system observability
-- Developing research-to-production workflows for systematic equity trading
-- Creating clear, decision-useful analytics for live trading performance
+## Current direction
+
+I'm currently improving the path from research to production: stronger validation, clearer risk controls, better execution visibility, and systems that explain what they are doing.
+
+I'm open to opportunities involving quantitative development, algorithmic trading infrastructure, and financial software engineering.
 
 ---
 
 <div align="center">
 
-*"The goal is not to predict the market. It is to build systems that respond to it reliably."*
+**Build the process. Measure the result. Improve the system.**
 
 </div>
